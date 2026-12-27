@@ -1,21 +1,57 @@
-# Hypercube
-<b>A modular, extensible application framework for Go.</b>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/go-hypercube/.github/main/profile/assets/go-hypercube-logo.svg">
+    <img src="https://raw.githubusercontent.com/go-hypercube/.github/main/profile/assets/go-hypercube-logo-black.svg" alt="Go Hypercube logo" width="144" height="144">
+  </picture>
+</p>
 
-Hypercube is a framework for building structured, maintainable Go applications. It emphasizes clear architecture, modular design, and an excellent developer experience.
+<h1 align="center">Go Hypercube</h1>
 
-Drawing inspiration from modern application frameworks, Hypercube embraces Go's core strengths—simplicity, explicitness, and composition—while providing a cohesive structure for your projects.
+<p align="center"><strong>A shared foundation for your Go backend.</strong></p>
 
-## Vision
-Our goal is to deliver a modern, batteries-included framework that the average Go developer can adopt with ease. It should cover all essential aspects of application development—from configuration and logging to database access and routing—so that developers can focus purely on business logic, without getting bogged down in boilerplate or infrastructure concerns.
+Go Hypercube is a batteries-included framework for developers building APIs,
+web applications, and background services in Go. It brings common backend work
+into a consistent application structure, so your features can share services
+and infrastructure as the application grows.
 
-## Status
-🚧 Early Development
+## Built to work together
 
-Hypercube is evolving rapidly. We're iterating quickly and making foundational improvements. As we are pre-v1, expect frequent changes (though we aim to keep disruptions minimal).
+- **Connect web and background work.** HTTP routing, validation, sessions,
+  queued jobs, scheduled tasks, and database migrations belong to the same
+  application, with shared services across them.
+- **Give features their own home.** Compose your application from plugins
+  with explicit dependencies and lifecycle hooks. Keep related services and
+  behavior together while sharing the application's foundation.
+- **Choose your infrastructure.** Independent drivers for caching, queues,
+  rate limiting, and file storage let you select backends that fit your
+  application. Register the components you need explicitly.
 
-## Contributing
-Hypercube is moving fast, and we'd love your input! Explore the repositories, join open discussions, report issues, or share ideas.
+## Explore the ecosystem
 
-Comprehensive documentation and formal contribution guidelines will be added as the framework matures.
+- **[Core framework](https://github.com/go-hypercube/go-hypercube)** —
+  Start here for the application foundation, HTTP tooling, background work,
+  and runnable examples.
+- **[Authentication](https://github.com/go-hypercube/hypercube-auth) &
+  [authorization](https://github.com/go-hypercube/hypercube-authorization)** —
+  Optional plugins for sign-in, sessions, and MFA, alongside roles,
+  permissions, and resource policies.
+- **Infrastructure drivers** —
+  Explore Redis-backed [caching](https://github.com/go-hypercube/hypercube-cache-redis),
+  [queues](https://github.com/go-hypercube/hypercube-queue-redis), and
+  [rate limiting](https://github.com/go-hypercube/hypercube-ratelimiter-redis),
+  or use [local](https://github.com/go-hypercube/hypercube-storage-local) and
+  [S3-compatible](https://github.com/go-hypercube/hypercube-storage-s3) file storage.
+  These are selected backends from the wider driver collection.
+- **[CLI](https://github.com/go-hypercube/cli) · Planned** —
+  A home for future command-line tooling and project setup.
+  The repository is currently a placeholder.
 
-Hypercube — A modular application framework for Go.
+## Help shape Hypercube
+
+Hypercube is in active development. APIs and project structure may change as
+the framework evolves. The source and examples are a place to explore the
+current design and see how the pieces fit together.
+
+Bug reports, focused pull requests, and feedback on real application needs
+are welcome. [Share feedback or report an issue](https://github.com/go-hypercube/go-hypercube/issues)
+to help shape what comes next.
