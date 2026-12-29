@@ -35,6 +35,15 @@ and infrastructure as the application grows.
   [authorization](https://github.com/go-hypercube/hypercube-authorization)** —
   Optional plugins for sign-in, sessions, and MFA, alongside roles,
   permissions, and resource policies.
+- **[Inspect workbench](https://github.com/go-hypercube/go-hypercube/tree/main/inspect)** —
+  An opt-in debugging dashboard for correlated requests, jobs, queries, logs,
+  and related activity, with redaction and bounded memory or SQL history.
+- **[Notifications](https://github.com/go-hypercube/hypercube-notification)** —
+  Send through mail, SMS, Slack, database inboxes, and broadcasting, with
+  immediate delivery or queued jobs.
+- **[Broadcasting](https://github.com/go-hypercube/hypercube-broadcast)** —
+  Deliver real-time updates over WebSockets and Server-Sent Events (SSE),
+  backed by memory, Redis, Valkey, or NATS.
 - **Infrastructure drivers** —
   Explore Redis-backed [caching](https://github.com/go-hypercube/hypercube-cache-redis),
   [queues](https://github.com/go-hypercube/hypercube-queue-redis), and
