@@ -42,9 +42,10 @@ and infrastructure as the application grows.
   or use [local](https://github.com/go-hypercube/hypercube-storage-local) and
   [S3-compatible](https://github.com/go-hypercube/hypercube-storage-s3) file storage.
   These are selected backends from the wider driver collection.
-- **[CLI](https://github.com/go-hypercube/cli) · Planned** —
-  A home for future command-line tooling and project setup.
-  The repository is currently a placeholder.
+- **[CLI](https://github.com/go-hypercube/cli)** —
+  Scaffold applications and generate handlers, migrations, seeders, jobs, and
+  commands. Serve your application, run migrations and seeders, and manage
+  workers, commands, and schedules from the terminal.
 
 ## Help shape Hypercube
 
